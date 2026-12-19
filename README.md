@@ -1,16 +1,35 @@
-# React + Vite
+# ✨ Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and creative personal portfolio showcasing the professional journey, skills, and achievements of a multi-talented creative professional.
 
-Currently, two official plugins are available:
+This portfolio highlights expertise across **Digital Marketing, Content Writing, Video Editing, Social Media Management, and Creative Design**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📊 Professional Statistics
+A snapshot of creative work and professional achievements:
+- ✍️ Content Writing Statistics
+- 🎬 Video Editing Statistics
+- 📈 Digital Marketing Activities
+- 🎨 Creative Projects
+- 🏆 Certifications & Achievements
 
-## React Compiler
+## 💼 Skills & Expertise
+- **Content Writing:** Blogs, Articles, Copywriting, SEO Content
+- **Digital Marketing:** SEO, Social Media Marketing, Content Marketing
+- **Video Editing:** Reels, Short-form Videos, Visual Storytelling
+- **Creative Design:** Social Media Creatives, Branding, Visual Content
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🔥 Featured Reels
+A collection of selected video editing works and creative content.
 
-## Expanding the Oxlint configuration
+## 🚀 Projects
+Explore selected projects showcasing creativity, professional skills, and practical experience.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🏅 Certifications
+A collection of professional certifications, courses, and learning achievements across different domains.
+
+## 🤝 Connect
+Find and connect through social and professional platforms.
+
+---
+
+⭐ Explore the portfolio to discover creative work, professional achievements, and the journey behind them.
